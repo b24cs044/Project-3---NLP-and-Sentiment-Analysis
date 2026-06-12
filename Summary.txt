@@ -1,0 +1,13 @@
+3. Written Report (300–400 Words): Explain TF-IDF and Describe Two Real-World Applications of Sentiment Analysis
+
+TF-IDF (Term Frequency–Inverse Document Frequency) is a widely used Natural Language Processing (NLP) technique that converts text into numerical values so that machine learning algorithms can analyze and understand textual information. Since machine learning models cannot process raw words directly, TF-IDF transforms text into structured numeric features.
+
+TF-IDF works by combining two important concepts. The first is Term Frequency (TF), which measures how often a word appears within a specific document. Words that appear more frequently receive higher importance scores. The second component is Inverse Document Frequency (IDF), which measures how unique a word is across the entire collection of documents. Words that occur in nearly every document receive lower importance because they provide little distinguishing information.
+
+By combining these two measures, TF-IDF highlights words that are common within a particular document but uncommon across the dataset. This allows machine learning models to focus on meaningful and informative words while reducing the impact of frequently occurring but less useful terms.
+
+One important real-world application of sentiment analysis is in e-commerce platforms. Companies analyze thousands of customer reviews to understand public opinion about products and services. Sentiment analysis automatically classifies reviews as positive, negative, or neutral, helping businesses identify customer satisfaction levels, product issues, and opportunities for improvement without manually reading every review.
+
+Another major application is customer support and service management. Organizations receive large volumes of emails, chat messages, and support requests daily. Sentiment analysis helps detect emotional tone and urgency within these communications. Messages expressing frustration or negative sentiment can be prioritized and routed to specialized support teams for faster resolution, improving customer experience and operational efficiency.
+
+Overall, TF-IDF serves as a fundamental technique for text representation, while sentiment analysis enables organizations to transform unstructured textual data into meaningful business insights and decision-making support.
